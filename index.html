@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClickFlow</title>
+<meta name="description" content="Encontramos la pieza que le falta a tu negocio y la construimos: sistemas con inteligencia artificial hechos a la medida para vender más, atender mejor y dejar de operar a mano.">
+<meta property="og:title" content="ClickFlow: encontramos la pieza que le falta a tu negocio">
+<meta property="og:description" content="Sistemas con inteligencia artificial hechos a la medida para empresas en México.">
+<meta property="og:image" content="https://rafasutton5-rgb.github.io/clickflow-web/medios/portada.jpg">
+<meta property="og:url" content="https://rafasutton5-rgb.github.io/clickflow-web/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rafasutton5-rgb.github.io/clickflow-web/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta name="theme-color" content="#0b0f0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0f0c'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23b9f53c'/%3E%3C/svg%3E">
+<link rel="preload" href="fuentes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#pieza">Saltar el recorrido</a>
+
+<header id="nav" data-tono="noche">
+  <a class="logo" href="#inicio" aria-label="ClickFlow, inicio">ClickFlow<i></i></a>
+  <button id="sonido" type="button" aria-pressed="false"><span>Sonido</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500v5h3.500L11 19V5L6.500 9.500z" fill="currentColor"/><path class="si" d="M14.500 9a4.200 4.200 0 0 1 0 6M17 6.300a8 8 0 0 1 0 11.400"/><path class="no" d="M15 9l6 6M21 9l-6 6"/></svg></button>
+</header>
+
+<main>
+<!-- ============ RECORRIDO ============ -->
+<section id="inicio" aria-label="Recorrido">
+  <div id="escena">
+    <canvas id="lienzo" role="img" aria-label="Una esfera lima rueda por un circuito que cruza una ciudad en miniatura"></canvas>
+    <div class="velo noche"></div><div class="velo dia"></div>
+
+    <div class="acto heroe" data-de="-20" data-a="34">
+      <h1>Encontramos la pieza que le falta a tu negocio.</h1>
+      <p>Y la construimos. Sistemas con inteligencia artificial, hechos a la medida, para vender más, atender mejor y dejar de operar a mano.</p>
+      <div class="fila"><a class="btn" href="#pieza">Encuentra la tuya</a><a class="btn linea" href="#contacto">Platiquemos</a></div>
+    </div>
+    <div class="acto" data-de="50" data-a="100">
+      <h2>Tu negocio ya camina.</h2>
+      <p>Tienes clientes, equipo y años de saber cómo se hacen las cosas.</p>
+    </div>
+    <div class="acto" data-de="112" data-a="158">
+      <h2>Hasta que algo se atora, o deja de crecer.</h2>
+      <p>El cliente que nadie contestó. El pedido que se arma a mano. Las ventas que llevan meses en el mismo número.</p>
+    </div>
+    <div class="acto golpe" data-de="180" data-a="216">
+      <h2>Click.</h2>
+      <p>Ponemos la pieza que faltaba.</p>
+    </div>
+    <div class="acto" data-de="238" data-a="284">
+      <h2>Vendes aunque la tienda esté cerrada.</h2>
+      <p>Alguien pregunta de madrugada y recibe en segundos lo que necesita para decidirse: qué hay, cuánto cuesta y cuándo le llega.</p>
+    </div>
+    <div class="acto" data-de="312" data-a="380">
+      <h2>Lo enredado se acomoda.</h2>
+      <p>Pedidos, inventarios y contenedores que se arman con tus reglas, sin pasar la tarde peleando con un Excel.</p>
+    </div>
+    <div class="acto" data-de="400" data-a="438">
+      <h2>Lo pendiente avanza.</h2>
+      <p>Cobranza, aprobaciones y reportes que se mueven solos y te avisan cuando te toca decidir.</p>
+    </div>
+    <div class="acto" data-de="462" data-a="534">
+      <h2>El que ya se iba, regresa y compra.</h2>
+      <p>Rescatamos carritos abandonados, despertamos a clientes que dejaron de comprarte y buscamos a los que todavía no te conocen.</p>
+    </div>
+    <div class="acto golpe" data-de="552" data-a="588">
+      <h2>Flow.</h2>
+      <p>Todo conectado y corriendo.</p>
+    </div>
+
+    <div id="lima"></div>
+  </div>
+</section>
+
+<!-- ============ DISTINTIVO ============ -->
+<section id="distinto" data-tono="dia">
+  <p class="grande" data-llenar>Otras empresas te preguntan qué quieres automatizar. Nosotros te enseñamos lo que no habías visto.</p>
+  <div class="cols">
+    <p>Casi todos los dueños saben qué les quita tiempo. Muy pocos saben qué ventas se les están yendo, o qué parte de su operación ya se puede resolver de otra manera.</p>
+    <p>Por eso empezamos por buscar: con tus datos, con tu gente y viendo cómo trabajas. La tecnología viene después, y se construye para ti. No tenemos paquetes.</p>
+  </div>
+</section>
+
+<!-- ============ BUSCADOR ============ -->
+<section id="pieza" data-tono="dia">
+  <div class="cab"><h2>¿Qué le falta al tuyo?</h2><p>Elige tu giro y toca los huecos. Unos son cosas que hoy te frenan. Otros son ventas y clientes que todavía no tienes.</p></div>
+  <div id="giros" role="group" aria-label="Giro de tu negocio"></div>
+  <div id="circuito"><svg aria-hidden="true"></svg><div id="huecos"></div></div>
+  <div id="ficha" aria-live="polite"></div>
+  <p class="nota">Son ejemplos para abrir la plática. Los tuyos salen de ver tu operación.</p>
+</section>
+
+<!-- ============ DEMOS ============ -->
+<section id="demos" data-tono="noche">
+  <div class="cab"><h2>Vende más, ahorra tiempo y ten todo en orden.</h2><p>Aquí hay cuatro ejemplos. Pruébalos.</p></div>
+
+  <article class="demo d1">
+    <div class="txt">
+      <h3>Todo tu negocio en una sola pantalla.</h3>
+      <p>Ventas, clientes, pedidos y cobros en un solo lugar, con una inteligencia artificial que conoce tus datos. Pregúntale algo.</p>
+      <div id="t-giros" role="group" aria-label="Tipo de negocio"></div>
+    </div>
+    <div id="tablero">
+      <div class="lado"><b id="t-neg"></b><div id="t-menu" role="group" aria-label="Secciones del tablero"></div><p>Conectado a<br><span id="t-con"></span></p></div>
+      <div id="t-vista"></div>
+      <div class="ia"><p class="ia-t"><i></i>Asistente</p><div id="ia-chat" aria-live="polite"></div><div id="ia-sug" role="group" aria-label="Preguntas de ejemplo"></div>
+        <form id="ia-f"><label class="oculto" for="ia-q">Pregunta al asistente</label><input id="ia-q" maxlength="90" placeholder="Pregunta lo que sea" autocomplete="off"><button type="submit" aria-label="Preguntar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.500 11.500L12 5l6.500 6.500" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form></div>
+    </div>
+    <p class="nota">Negocios y datos inventados para el ejemplo. El tuyo se arma con lo que ya usas.</p>
+  </article>
+
+  <article class="demo d2">
+    <div class="txt">
+      <h3>Tu mercancía, acomodada sola.</h3>
+      <p>Un contenedor, un almacén o un camión de reparto son el mismo problema: muchas cosas, poco espacio y tus reglas. Cámbialas y mira cómo el sistema prueba opciones hasta encontrar la que mejor cabe.</p>
+      <div id="modos" role="group" aria-label="Qué quieres acomodar"></div>
+      <div id="reglas"></div>
+      <button class="btn oscuro" id="acomodar" type="button">Acomodar otra vez</button>
+    </div>
+    <div class="cont">
+      <div class="caja"><canvas id="acomodo" role="img" aria-label="Espacio visto de lado, llenándose de cajas"></canvas></div>
+      <dl><div><dd id="t-lleno">0%</dd><dt>del espacio usado</dt></div><div><dd id="t-prueba">0</dd><dt>combinaciones probadas</dt></div></dl>
+      <p class="nota">El cálculo corre en vivo en tu navegador, con cajas inventadas.</p>
+    </div>
+  </article>
+
+  <article class="demo d3" data-t="noche">
+    <div class="txt">
+      <h3>Un vendedor que contesta a las 3:12 de la mañana.</h3>
+      <p>Conoce tu catálogo, recomienda, resuelve dudas y sabe cuándo pasarle la conversación a una persona. Hazle una pregunta.</p>
+      <div id="chips" role="group" aria-label="Preguntas de ejemplo"></div>
+      <p class="nota">Tienda y respuestas de ejemplo.</p>
+    </div>
+    <div class="cel"><div class="barra"><b>3:12</b><span>Tienda de chamarras</span></div><div id="chat" aria-live="polite"></div></div>
+  </article>
+
+  <article class="demo d4">
+    <div class="txt">
+      <h3>Clientes nuevos, sin salir a buscarlos.</h3>
+      <p>El sistema busca empresas que sí compran lo que vendes, descarta las que no sirven y deja escrito el primer mensaje. Pruébalo con lo tuyo.</p>
+      <form id="busca"><label for="b-vendo">¿Qué vendes?</label><input id="b-vendo" maxlength="60" placeholder="Uniformes bordados" autocomplete="off">
+        <span id="b-et">¿A quién?</span><div id="b-quien" role="group" aria-labelledby="b-et"></div>
+        <button class="btn oscuro" type="submit">Buscar clientes</button></form>
+    </div>
+    <div class="hallazgos">
+      <p class="estado" id="b-estado" aria-live="polite"></p>
+      <ul id="b-lista"></ul>
+      <div id="b-msj" aria-live="polite"></div>
+      <p class="nota">Empresas inventadas para el ejemplo. Los mensajes reales los apruebas tú antes de que salgan.</p>
+    </div>
+  </article>
+</section>
+
+<!-- ============ AMPLITUD ============ -->
+<section id="todo" data-tono="dia">
+  <h2>Lo que se te ocurra, lo construimos.</h2>
+  <div id="cinta" aria-hidden="true"></div>
+  <ul id="lista" class="oculto"></ul>
+  <div class="pide">
+    <p>Todo eso ya lo armamos o lo diseñamos. Si lo tuyo no está en la lista, mejor: se hace desde cero para ti.</p>
+    <form id="idea"><label for="i-idea">¿Qué te gustaría que existiera en tu negocio?</label><div><input id="i-idea" maxlength="200" placeholder="Algo que me avise cuando..." autocomplete="off"><button class="btn oscuro" type="submit">Constrúyanlo</button></div></form>
+  </div>
+</section>
+
+<!-- ============ TRABAJO ============ -->
+<section id="trabajo" data-tono="dia">
+  <div class="cab"><h2>De la primera plática a tenerlo corriendo.</h2></div>
+  <ol id="pasos">
+    <li><h3>Vemos cómo trabajas</h3><p>Una llamada para entender tu negocio, y si hace falta nos sentamos con tu equipo. Preguntamos mucho.</p></li>
+    <li><h3>Te decimos qué encontramos</h3><p>Qué te frena, qué ventas se te están yendo y de dónde pueden salir clientes nuevos. También te decimos qué no vale la pena.</p></li>
+    <li><h3>Pruebas una muestra</h3><p>Antes de construir todo, tocas una versión con un caso tuyo. Si no te sirve, lo cambiamos ahí.</p></li>
+    <li><h3>Lo echamos a andar</h3><p>Lo conectamos a lo que ya usas, le enseñamos a tu gente y nos quedamos para ajustarlo.</p></li>
+  </ol>
+  <div id="tratos">
+    <p><b>Encima de lo que ya usas.</b> Tu Excel, tu WhatsApp, tu tienda y tu sistema se quedan.</p>
+    <p><b>Todo por escrito.</b> Qué incluye, qué no incluye y cuánto cuesta, antes de empezar.</p>
+    <p><b>Lo delicado lo aprueba una persona.</b> Tú decides qué sale solo y qué espera tu visto bueno.</p>
+    <p><b>Hablas con quien lo construye.</b> Somos Rafael Sutton e Isaac Duek, los dos socios. Sin intermediarios.</p>
+  </div>
+</section>
+
+<!-- ============ PREGUNTAS ============ -->
+<section id="preguntas" data-tono="dia">
+  <h2>Lo que casi todos preguntan</h2>
+  <div>
+    <details open><summary>¿Tengo que dejar mi Excel?</summary><p>No. Si tu operación vive en hojas de cálculo, construimos encima. Tu equipo sigue trabajando donde ya sabe y el sistema hace lo demás.</p></details>
+    <details><summary>¿Cuánto cuesta?</summary><p>Depende de la pieza. Primero vemos qué necesitas y después recibes un precio por escrito, con lo que incluye y lo que no, antes de comprometerte a nada. Trabajas directo con los dos socios, así que no pagas la estructura de una agencia grande. Compara nuestro precio con el de quien quieras.</p></details>
+    <details><summary>¿Y si la inteligencia artificial se equivoca?</summary><p>Se diseña pensando en eso. Las respuestas salen de tu información, hay límites claros de lo que puede hacer y, cuando no sabe, se lo pasa a una persona en lugar de inventar.</p></details>
+    <details><summary>¿Tengo que saber de tecnología?</summary><p>No. Tú nos explicas tu negocio como se lo explicarías a alguien nuevo en la empresa. Lo técnico nos toca a nosotros.</p></details>
+    <details><summary>¿Qué pasa con mis datos?</summary><p>Pedimos solo los accesos que el sistema necesita. Tu nombre, tus números y tus pantallas no se enseñan a nadie sin tu permiso por escrito.</p></details>
+    <details><summary>No sé qué necesito. ¿Aun así les escribo?</summary><p>Sobre todo si no sabes. Encontrarlo es la primera parte de nuestro trabajo.</p></details>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section id="contacto" data-tono="noche">
+  <div class="izq">
+    <h2>Cuéntanos qué haces. Te decimos una pieza que te falta.</h2>
+    <p>Escribe como hablas. Con dos líneas nos basta para empezar.</p>
+    <p class="directo">WhatsApp <a data-wa>55 3034 4255</a><br>Instagram <a href="https://www.instagram.com/clickflow.mx/" target="_blank" rel="noopener">@clickflow.mx</a></p>
+  </div>
+  <form id="forma" novalidate>
+    <label for="f-nombre">Tu nombre</label><input id="f-nombre" autocomplete="name">
+    <label for="f-dato">Tu WhatsApp o correo, para contestarte</label><input id="f-dato" autocomplete="tel" maxlength="80" aria-describedby="f-error"><p id="f-error" role="alert"></p>
+    <label for="f-negocio">Tu negocio</label><input id="f-negocio" autocomplete="organization">
+    <span class="et" id="q-et">¿Qué buscas? Elige las que quieras</span><div id="quiero" role="group" aria-labelledby="q-et"></div>
+    <label for="f-atora">Cuéntanos más: qué te frena o dónde quieres crecer</label><textarea id="f-atora" rows="3"></textarea>
+    <input id="f-web" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" id="enviar" type="submit">Enviar</button>
+    <p id="f-estado" role="status"></p>
+    <p class="nota">Tus datos los cuida <span data-responsable></span>. Usamos lo que escribas aquí solo para contestarte y preparar tu propuesta, y puedes pedirnos por WhatsApp que lo borremos. Lee el <a href="aviso.html">aviso de privacidad</a>. Si prefieres, <a id="por-wa">mándalo por WhatsApp</a>.</p>
+  </form>
+</section>
+</main>
+
+<a id="wa" data-wa aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5A12.3 12.3 0 0 0 5.4 22L3.8 28.2l6.4-1.6A12.3 12.3 0 1 0 16 3.5z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><path d="M11.7 9.6c-.6 0-1.8.8-1.8 2.7 0 1.900 1.300 3.700 1.900 4.400.7.900 2.900 3.700 6.500 4.700 2.400.6 3.900-.9 4-2.200.1-.6 0-.8-.3-1l-2.500-1.200c-.4-.2-.7-.1-1 .3l-.9 1.100c-.2.3-.5.3-.9.1-1.800-.7-3.200-1.900-4.200-3.600-.2-.4-.1-.6.1-.9l.8-1c.2-.3.2-.6.100-.9l-1.100-2.500c-.1-.2-.3-.3-.7-.3z" fill="currentColor"/></svg><span>Escríbenos</span></a>
+
+<footer data-tono="noche">
+  <p class="marca" aria-hidden="true">ClickFlow<i id="punto"></i></p>
+  <div><span>Automatización con inteligencia artificial para empresas en México.</span><a data-wa>WhatsApp 55 3034 4255</a><a href="https://www.instagram.com/clickflow.mx/" target="_blank" rel="noopener">Instagram @clickflow.mx</a><a href="aviso.html">Aviso de privacidad</a><a href="#inicio">Volver a empezar</a></div>
+</footer>
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
